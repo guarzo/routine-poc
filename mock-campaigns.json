@@ -1,0 +1,97 @@
+{
+  "_comment": "Mock PSA Partner Offers campaigns — replace with Supabase query in Phase 2",
+  "generated_at": "2026-04-19",
+  "campaigns": [
+    {
+      "id": 1,
+      "name": "Modern WotC PSA 10 — 80% CL",
+      "buy_rate": 0.80,
+      "price_floor": 25.00,
+      "cl_confidence_min": 0.75,
+      "status": "active",
+      "fills_last_7d": 12,
+      "fills_prior_7d": 9,
+      "avg_fill_amount": 87.40,
+      "cl_trend_7d": 0.02,
+      "notes": "Steady performer"
+    },
+    {
+      "id": 2,
+      "name": "Neo PSA 9 — 75% CL",
+      "buy_rate": 0.75,
+      "price_floor": 40.00,
+      "cl_confidence_min": 0.70,
+      "status": "active",
+      "fills_last_7d": 1,
+      "fills_prior_7d": 4,
+      "avg_fill_amount": 142.00,
+      "cl_trend_7d": -0.08,
+      "notes": "CL dropping — risk of overpaying"
+    },
+    {
+      "id": 3,
+      "name": "Vintage Base Set PSA 8+ — 70% CL",
+      "buy_rate": 0.70,
+      "price_floor": 75.00,
+      "cl_confidence_min": 0.80,
+      "status": "active",
+      "fills_last_7d": 0,
+      "fills_prior_7d": 0,
+      "avg_fill_amount": null,
+      "cl_trend_7d": 0.01,
+      "notes": "No fills in 14 days — buy rate may be too tight"
+    },
+    {
+      "id": 4,
+      "name": "Modern Japanese PSA 10 — 80% CL",
+      "buy_rate": 0.80,
+      "price_floor": 30.00,
+      "cl_confidence_min": 0.65,
+      "status": "active",
+      "fills_last_7d": 8,
+      "fills_prior_7d": 7,
+      "avg_fill_amount": 62.15,
+      "cl_trend_7d": 0.04,
+      "notes": "Healthy, CL trending up"
+    },
+    {
+      "id": 5,
+      "name": "Crystal Pokémon Trophy — 85% CL",
+      "buy_rate": 0.85,
+      "price_floor": 200.00,
+      "cl_confidence_min": 0.60,
+      "status": "active",
+      "fills_last_7d": 0,
+      "fills_prior_7d": 1,
+      "avg_fill_amount": 340.00,
+      "cl_trend_7d": 0.00,
+      "notes": "Low volume by design — trophy campaign"
+    },
+    {
+      "id": 6,
+      "name": "Gold Star PSA 9+ — 82% CL",
+      "buy_rate": 0.82,
+      "price_floor": 150.00,
+      "cl_confidence_min": 0.70,
+      "status": "active",
+      "fills_last_7d": 2,
+      "fills_prior_7d": 0,
+      "avg_fill_amount": 415.00,
+      "cl_trend_7d": 0.03,
+      "notes": "Picked up this week"
+    },
+    {
+      "id": 7,
+      "name": "E-Reader Era PSA 9 — 78% CL",
+      "buy_rate": 0.78,
+      "price_floor": 35.00,
+      "cl_confidence_min": 0.65,
+      "status": "active",
+      "fills_last_7d": 15,
+      "fills_prior_7d": 6,
+      "avg_fill_amount": 54.80,
+      "cl_trend_7d": 0.01,
+      "notes": "Volume spike — check if rate is too loose"
+    }
+  ]
+}
